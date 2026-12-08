@@ -22,17 +22,28 @@ SVG & PNG files are available for BitFi, BFI, bfBTC and bfUSD brand assets.
 
 <img src="/assets/BFI-logo-symbol-color.svg" alt="BFI icon" width="417" height="417" />
 
-[Download SVG](/assets/BFI-logo-symbol-color.svg) · [Download PNG](/assets/BFI-logo-symbol-color.png)
+<a href="/assets/BFI-logo-symbol-color.svg" download>Download SVG</a> · <a href="/assets/BFI-logo-symbol-color.png" download>Download PNG</a>
 
 ### bfBTC Logo
-![bfBTC logo](/assets/bfBTC-logo-symbol-color.png)
+
+<img src="/assets/bfBTC-logo-symbol-color.svg" alt="bfBTC logo" width="417" height="417" />
+
+<a href="/assets/bfBTC-logo-symbol-color.svg" download>Download SVG</a> · <a href="/assets/bfBTC-logo-symbol-color.png" download>Download PNG</a>
 
 ### bfUSD Logo
-![bfUSD logo](/assets/bfUSD-logo-symbol-color.png)
+
+<img src="/assets/bfUSD-logo-symbol-color.svg" alt="bfUSD logo" width="417" height="417" />
+
+<a href="/assets/bfUSD-logo-symbol-color.svg" download>Download SVG</a> · <a href="/assets/bfUSD-logo-symbol-color.png" download>Download PNG</a>
 
 ### Horizon bfUSD Logo
-![hbfUSD logo](/assets/hbfUSD-logo-symbol-color.png)
+
+<img src="/assets/hbfUSD-logo-symbol-color.svg" alt="hbfUSD logo" width="417" height="417" />
+
+<a href="/assets/hbfUSD-logo-symbol-color.svg" download>Download SVG</a> · <a href="/assets/hbfUSD-logo-symbol-color.png" download>Download PNG</a>
 
 ### Pulsar bfUSD Logo
-![pbfUSD logo](/assets/pbfUSD-logo-symbol-color.png)
 
+<img src="/assets/pbfUSD-logo-symbol-color.svg" alt="pbfUSD logo" width="417" height="417" />
+
+<a href="/assets/pbfUSD-logo-symbol-color.svg" download>Download SVG</a> · <a href="/assets/pbfUSD-logo-symbol-color.png" download>Download PNG</a>
