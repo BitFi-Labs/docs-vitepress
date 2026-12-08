@@ -8,7 +8,7 @@ You can find BitFi’s brand assets, including primary colors, fonts, logos, and
 
 [https://www.bitfi.one/brand-assets](https://www.bitfi.one/brand-assets)
 
-SVG and transparent PNG token icons are available for BFI, bfBTC, bfUSD, Horizon bfUSD, and Pulsar bfUSD.
+White-background SVG and PNG token icons are available for BFI, bfBTC, bfUSD, Horizon bfUSD, and Pulsar bfUSD.
 
 <a href="/assets/bitfi-brand-assets.zip" download>Download the full asset kit (ZIP)</a>
 
